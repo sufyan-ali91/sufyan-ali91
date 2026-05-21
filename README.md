@@ -46,6 +46,8 @@ Charity donation & management platform (Android & iOS)
 - https://mknailsnbeauty.com/
 - https://givehopecy.com/
 - https://playzy.eu/
+- https://plumber-seven-mauve.vercel.app/
+- https://papouis-dairies.vercel.app/
    
    
 
