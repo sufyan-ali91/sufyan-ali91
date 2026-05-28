@@ -21,6 +21,7 @@
 ### 📱 PlayZy
 Sports buddy finder app (Android & iOS)  
 🔗 https://play.google.com/store/apps/details?id=com.serban.playzy  
+🔗 https://apps.apple.com/us/app/playzy/id6760649566
 
 ---
 
@@ -70,6 +71,7 @@ Charity donation & management platform (Android & iOS)
 - https://diana-hern-ndez.vercel.app/
 - https://nd-academy-sal-n-j88n.vercel.app/
 - https://studio-3-orcin.vercel.app/
+- https://anabell-fiestas.vercel.app/
   
 
 
