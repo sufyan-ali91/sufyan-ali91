@@ -43,7 +43,6 @@ Charity donation & management platform (Android & iOS)
 ## 🌐 Web Projects
 - https://stayslocal.eu/
 - https://stayslocalpartners.eu/
-- https://arapropertiesuae.com/  
 - https://mknailsnbeauty.com/
 - https://givehopecy.com/
 - https://playzy.eu/
@@ -64,6 +63,7 @@ Charity donation & management platform (Android & iOS)
 - https://italian-law.vercel.app/
 - https://dent-remover.vercel.app/
 - https://crayzee-t-s-wholesale-limited.vercel.app/
+- https://arapropertiesuae.com/  
 - https://drain-cleaning-paphos.vercel.app/
 - https://back-in-action-two.vercel.app/
 - https://14th-street-animal-hospital.vercel.app/
