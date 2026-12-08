@@ -63,7 +63,6 @@ Charity donation & management platform (Android & iOS)
 - https://plumbing-project-aus.vercel.app/
 - https://italian-law.vercel.app/
 - https://dent-remover.vercel.app/
-- https://auto-dent-removal.vercel.app/
 - https://crayzee-t-s-wholesale-limited.vercel.app/
 - https://drain-cleaning-paphos.vercel.app/
 - https://back-in-action-two.vercel.app/
