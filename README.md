@@ -104,5 +104,5 @@ Charity donation & management platform (Android & iOS)
 ---
 
 ## 📫 Contact Me
-- 📧 Email: sufyanali9115@email.com  
+- 📧 Email: sufyanali9115@gmail.com  
 - 💼 GitHub: https://github.com/sufyan-ali91  
