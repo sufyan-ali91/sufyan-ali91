@@ -8,7 +8,7 @@ Building scalable cross-platform applications, cloud-backed systems, and client-
 
 ## 🧑‍💻 About Me
 
-• 🎓 Education: BS in Information Technology (University of Education, Lahore) — strong foundations in algorithms, data structures, databases, artificial intelligence, data mining, and network security.
+• 🎓 Education: BS in Information Technology (University of Education, Lahore) strong foundations in algorithms, data structures, databases, artificial intelligence, data mining, and network security.
 • 📱 Mobile & Full-Stack Engineering: Experienced in architecting end-to-end Android, iOS, and web platforms using clean architecture, secure authentication, and real-time cloud backends.
 • 🔒 Privacy-First & Applied Systems: Interested in artificial intelligence, data-driven systems, and secure software engineering.
 - 📱 Flutter Developer (Android & iOS)
@@ -41,6 +41,14 @@ Charity donation & management platform (Android & iOS)
 🔗 https://play.google.com/store/apps/details?id=com.cy.givehope  
 🍎 https://apps.apple.com/cy/app/givehope-cy/id6761359339  
  
+
+---
+
+### 📄 EasyPDFPlay — Client-Side Browser PDF Editor
+
+Privacy-first open-source PDF editor that processes all document modifications locally in the browser without server uploads.
+• Tech Stack: JavaScript, pdf.js, pdf-lib, fontkit, Vercel
+• Live: easypdfplay.com
 
 ---
 
