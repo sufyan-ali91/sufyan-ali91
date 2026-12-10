@@ -1,8 +1,8 @@
-# Hi 👋, I'm Sufyan Ali
 
-🚀 Flutter Developer | Mobile (Android & iOS) apps and Website Engineer  
-💡 I build real-world, problem-solving applications (CRM, platforms, systems & custom solutions)  
-📍 Pakistan  
+Hi 👋, I'm Sufyan Ali
+
+Information Technology Graduate (BS IT, 3.41/4.0 CGPA) | Full-Stack & Mobile Software Engineer
+Building scalable cross-platform applications, cloud-backed systems, and client-side web tools for users across Europe, the US, Australia, and Pakistan.
 
 ---
 
