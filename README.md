@@ -48,8 +48,7 @@ Charity donation & management platform (Android & iOS)
 
 Privacy-first open-source PDF editor that processes all document modifications locally in the browser without server uploads.
 • Tech Stack: JavaScript, pdf.js, pdf-lib, fontkit, Vercel
-• Live: easypdfplay.com
-
+• Live: https://easypdfplay.com/
 ---
 
 ## 🌐 Web Projects
