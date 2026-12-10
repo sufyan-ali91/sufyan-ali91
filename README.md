@@ -7,6 +7,10 @@ Building scalable cross-platform applications, cloud-backed systems, and client-
 ---
 
 ## 🧑‍💻 About Me
+
+• 🎓 Education: BS in Information Technology (University of Education, Lahore) — strong foundations in algorithms, data structures, databases, artificial intelligence, data mining, and network security.
+• 📱 Mobile & Full-Stack Engineering: Experienced in architecting end-to-end Android, iOS, and web platforms using clean architecture, secure authentication, and real-time cloud backends.
+• 🔒 Privacy-First & Applied Systems: Interested in artificial intelligence, data-driven systems, and secure software engineering.
 - 📱 Flutter Developer (Android & iOS)
 - 🌐 Web & API Integration Specialist
 - 🧠 Focused on real-world problem solving apps
