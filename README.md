@@ -44,7 +44,7 @@ Charity donation & management platform (Android & iOS)
 
 ---
 
-### 📄 EasyPDFPlay — Client-Side Browser PDF Editor
+### 📄 EasyPDFPlay Client-Side Browser PDF Editor
 
 Privacy-first open-source PDF editor that processes all document modifications locally in the browser without server uploads.
 • Tech Stack: JavaScript, pdf.js, pdf-lib, fontkit, Vercel
